@@ -1,7 +1,7 @@
-# Data Preprocessing for Machine Learning
+# Simple Linear Regression Model
 
 ## 📌 Project Overview
-This project focuses on preprocessing a raw dataset to make it suitable for machine learning models. Proper preprocessing improves model performance and reliability.
+This project demonstrates the implementation of a Linear Regression model to predict continuous values using a real-world dataset.
 
 ## 📊 Dataset
 Boston Housing Dataset  
@@ -10,12 +10,15 @@ Boston Housing Dataset
 - Target Variable: MEDV (Median value of owner-occupied homes)
 
 ## ⚙️ Steps Performed
-- Loaded a raw space-separated dataset
-- Assigned meaningful column names
-- Checked and verified missing values
-- Separated features and target variable
+- Loaded and preprocessed the dataset
+- Split data into training and testing sets
 - Standardized numerical features using StandardScaler
-- Split the dataset into training and testing sets (80:20)
+- Trained a Linear Regression model using scikit-learn
+- Evaluated the model using R-squared and Mean Squared Error (MSE)
+
+## 📈 Model Performance
+- R-squared Score: ~0.66  
+- Mean Squared Error: ~24.29  
 
 ## 🛠 Tools & Technologies
 - Python
@@ -23,4 +26,4 @@ Boston Housing Dataset
 - Scikit-learn
 
 ## ✅ Outcome
-The dataset was successfully cleaned, standardized, and prepared for machine learning model training.
+Successfully built and evaluated a Linear Regression model capable of predicting housing prices.
